@@ -6,7 +6,7 @@ RFID Attendance is a powerful solution designed to help organizations track atte
 ## **Installation**
 
 ### 1. Download the Installer
-- Visit the [Releases](https://github.com/your-repo/releases) page.
+- Visit the [Releases](https://github.com/TheTractorHacker/Visual_Basic_RFID_Database/releases) page.
 - Download the latest version of the **RFID Attendance** installer.
 
 ### 2. Run the Installer
