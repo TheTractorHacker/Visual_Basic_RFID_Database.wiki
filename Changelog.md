@@ -45,3 +45,27 @@
 ## **[3.1.1] - 2024-09-14**
 ### ✨ Added
 - **Automatic Directory Creation:** Automatically creates directories for each class used, improving organization and ease of use.
+
+---
+
+## **[3.2.0] - 2024-09-15**
+### ✨ Added
+- **Web GUI:** Introduced a web-based interface for managing attendance:
+  - **Student and Class Management:** Add, edit, and remove students and classes.
+  - **Edit Attendance Records:** Easily update or delete attendance entries.
+  - **RFID Card Management:** Reassign or modify RFID card assignments for students.
+  - **Print Attendance Reports:** Generate and print attendance reports directly from the interface.
+  - **Filter Functionality:** Advanced search and filter options for streamlined data handling.
+
+### 🛠️ Fixed
+- **Database Synchronization:** Improved synchronization between the desktop application and the database files for consistent and reliable data handling.
+- **Reload Performance:** Optimized the reload functionality to efficiently handle large datasets and improve responsiveness.
+- **Path Configurations:** Enhanced flexibility for path configurations to ensure smooth operation across network and local environments.
+
+### 🚀 Improvements
+- **User Experience:** Improved navigation and usability within the web GUI.
+- **Stability Enhancements:** Reduced potential errors during data loading and synchronization.
+
+---
+
+This release introduces significant enhancements to both desktop and web-based functionalities, providing users with powerful tools for managing attendance efficiently and effectively.
