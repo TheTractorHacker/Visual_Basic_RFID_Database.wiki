@@ -10,7 +10,7 @@ RFID Attendance is a powerful solution designed to help organizations track atte
 - Download the latest version of the **RFID Attendance** installer.
 
 ### 2. Run the Installer
-- Locate and double-click the downloaded `RFID_Attendance_Setup.exe` file.
+- Locate and double-click the downloaded `SQL-Attend.msi` file.
 - Follow the on-screen instructions to complete the installation.
 - Carefully review and accept the License Agreement to proceed.
 
